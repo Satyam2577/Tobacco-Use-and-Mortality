@@ -1,0 +1,27 @@
+age
+cigarettes_per_day
+years_smoking
+bmi
+has_diabetes
+has_hypertension
+has_heart_disease
+tobacco_use_duration
+pack_years
+health_risk_score
+gender_Male
+smoking_status_Former
+smoking_status_Never
+income_level_Low
+income_level_Medium
+education_level_Graduate
+education_level_High School
+alcohol_consumption_Moderate
+alcohol_consumption_None
+exercise_frequency_None
+exercise_frequency_Weekly
+age_group_46-55
+age_group_56-65
+age_group_65+
+bmi_category_Normal
+bmi_category_Overweight
+bmi_category_Obese
